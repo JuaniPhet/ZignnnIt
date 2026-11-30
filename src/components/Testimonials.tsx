@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { visibleTestimonials, type Testimonial } from "@/data/testimonials";
@@ -37,9 +38,13 @@ function Card({ item, hidden }: { item: Testimonial; hidden?: boolean }) {
         {item.quote[locale]}
       </blockquote>
       <div className="mt-7 flex items-center gap-4">
-        <span aria-hidden="true" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-carbon font-display text-lg font-bold text-amber dark:bg-amber dark:text-carbon">
-          {initials(item.name)}
-        </span>
+        {item.photo ? (
+          <Image src={item.photo} alt="" width={48} height={48} sizes="48px" className="h-12 w-12 shrink-0 rounded-full object-cover ring-2 ring-amber/40" />
+        ) : (
+          <span aria-hidden="true" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-carbon font-display text-lg font-bold text-amber dark:bg-amber dark:text-carbon">
+            {initials(item.name)}
+          </span>
+        )}
         <div className="min-w-0">
           <p className="font-semibold text-foreground">{item.name}</p>
           <p className="text-sm text-muted-foreground">{item.role[locale]}</p>
