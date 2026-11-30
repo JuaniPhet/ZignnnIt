@@ -2,12 +2,12 @@
   "metadata": {
     "siteName": "ZignnnIt",
     "home": {
-      "title": "ZignnnIt — Agence créative digitale",
+      "title": "ZignnnIt | Agence créative digitale",
       "description": "Nous créons des marques et des produits qui se démarquent : identité visuelle, design UI/UX et développement web & mobile pour les entreprises ambitieuses."
     },
     "projects": {
       "title": "Nos projets",
-      "description": "Une sélection de missions menées à bien — des identités visuelles aux applications web et mobiles."
+      "description": "Une sélection de missions menées à bien, des identités visuelles aux applications web et mobiles."
     },
     "contact": {
       "title": "Contactez-nous",
@@ -32,7 +32,7 @@
     "projects": "Projets",
     "contact": "Contact",
     "shop": "Boutique",
-    "homeAria": "ZignnnIt — accueil",
+    "homeAria": "ZignnnIt, accueil",
     "openMenu": "Ouvrir le menu de navigation",
     "closeMenu": "Fermer le menu de navigation",
     "toggleTheme": "Changer de thème"
@@ -47,7 +47,7 @@
     "badge": "Agence créative digitale",
     "title": "Nous créons des marques et des produits qui se démarquent.",
     "highlight": "se démarquent.",
-    "subtitle": "<b>Identité visuelle, UI/UX et développement web & mobile</b> pour les entreprises ambitieuses — du premier croquis au lancement.",
+    "subtitle": "<b>Identité visuelle, UI/UX et développement web & mobile</b> pour les entreprises ambitieuses, du premier croquis au lancement.",
     "cta": "Prêt à zignnn votre projet ?",
     "secondary": "Découvrir nos services",
     "illustrationTitle": "Bureau créatif : écran avec un logiciel de dessin, tasse fumante, lampe, horloge et cactus",
@@ -68,10 +68,10 @@
   "aboutPage": {
     "badge": "À propos de ZignnnIt",
     "heroTitle": "Un studio créatif où <hl>le design et le code</hl> ne font qu’un.",
-    "heroText": "Nous aidons les entreprises ambitieuses à se démarquer et à bien fonctionner — de l’identité visuelle au produit que leurs clients utilisent chaque jour.",
+    "heroText": "Nous aidons les entreprises ambitieuses à se démarquer et à bien fonctionner, de l’identité visuelle au produit que leurs clients utilisent chaque jour.",
     "storyTitle": "Notre <hl>histoire</hl>",
     "storyP1": "<b>ZignnnIt</b> repose sur une conviction simple : une marque et les produits digitaux qui la portent doivent être conçus ensemble. Basés à Douala, au Cameroun, nous travaillons avec des clients partout dans le monde et réunissons design graphique, UI/UX et développement web & mobile sous un même toit.",
-    "storyP2": "Notre mission : transformer vos idées en expériences digitales belles, utiles et durables. Du premier croquis au lancement — et après — nous restons à vos côtés avec une exigence constante de qualité, de clarté et d’innovation.",
+    "storyP2": "Notre mission : transformer vos idées en expériences digitales belles, utiles et durables. Du premier croquis au lancement et au-delà, nous restons à vos côtés avec une exigence constante de qualité, de clarté et d’innovation.",
     "processTitle": "Notre <hl>méthode</hl>",
     "processSubtitle": "Quatre étapes, une seule équipe, aucune rupture entre le design et le développement.",
     "steps": {
@@ -108,14 +108,14 @@
       },
       "partnership": {
         "title": "Partenariat",
-        "text": "Nous travaillons avec vous, pas seulement pour vous — et nous restons là après le lancement."
+        "text": "Nous travaillons avec vous, pas seulement pour vous, et nous restons là après le lancement."
       }
     },
     "teamTitle": "Nos <hl>collaborateurs</hl>",
     "teamSubtitle": "Les personnes derrière ZignnnIt.",
     "linkedinAria": "{name} sur LinkedIn",
     "ctaTitle": "Un projet en tête ?",
-    "ctaText": "Parlez-nous-en — nous répondons sous 24 heures.",
+    "ctaText": "Parlez-nous-en : nous répondons sous 24 heures.",
     "ctaButton": "Parlons-en"
   },
   "services": {
@@ -127,7 +127,7 @@
       "graphicDesign": {
         "title": "Design graphique",
         "quote": "« Transformer les idées en visuels captivants. »",
-        "description": "Nous donnons vie à votre marque avec des créations uniques et percutantes — du logo aux supports marketing — réalisées avec précision et souci du détail.",
+        "description": "Nous donnons vie à votre marque avec des créations uniques et percutantes, du logo aux supports marketing, réalisées avec précision et souci du détail.",
         "deliverables": [
           "Logo & identité visuelle",
           "Charte graphique",
@@ -151,7 +151,7 @@
       "webDevelopment": {
         "title": "Développement web",
         "quote": "« Des sites qui inspirent et qui performent. »",
-        "description": "Des sites dynamiques et responsives, adaptés à vos objectifs — conçus pour la performance, la sécurité et l’évolutivité.",
+        "description": "Des sites dynamiques et responsives, adaptés à vos objectifs, conçus pour la performance, la sécurité et l’évolutivité.",
         "deliverables": [
           "Sites vitrines & landing pages",
           "Applications web & tableaux de bord",
@@ -177,7 +177,7 @@
   "projects": {
     "title": "Nos <hl>projets</hl>",
     "subtitle": "Des missions menées à bien.",
-    "pageSubtitle": "Une sélection de missions menées à bien — de l’identité visuelle au développement full-stack.",
+    "pageSubtitle": "Une sélection de missions menées à bien, de l’identité visuelle au développement full-stack.",
     "viewProject": "Voir le projet",
     "seeAll": "Voir tous les projets",
     "seeAllSubtitle": "Découvrez notre portfolio complet",
@@ -197,7 +197,7 @@
     "playVideo": "Lire la vidéo : {title}",
     "gallery": "Galerie",
     "openImage": "Ouvrir l’image {index} sur {total}",
-    "imageAlt": "{title} — visuel {index}",
+    "imageAlt": "{title}, visuel {index}",
     "close": "Fermer",
     "previous": "Image précédente",
     "next": "Image suivante",
@@ -217,7 +217,7 @@
   },
   "stats": {
     "title": "Travaillons <hl>ensemble</hl>",
-    "subtitle": "Nous transformons les idées en expériences digitales et visuelles uniques — sites web, applications mobiles et design graphique.",
+    "subtitle": "Nous transformons les idées en expériences digitales et visuelles uniques : sites web, applications mobiles et design graphique.",
     "backgroundAlt": "L’équipe ZignnnIt au travail",
     "projects": "Projets livrés",
     "clients": "Clients satisfaits",
@@ -300,7 +300,7 @@
     "title": "Templates <hl>design</hl>",
     "subtitle": "L’endroit idéal pour acheter des templates design premium, conçus avec passion et précision.",
     "comingSoon": "Bientôt",
-    "description": "Nous préparons une collection de templates professionnels — des maquettes web aux kits d’identité visuelle. Restez à l’écoute, ça va être grand.",
+    "description": "Nous préparons une collection de templates professionnels, des maquettes web aux kits d’identité visuelle. Restez à l’écoute, ça va être grand.",
     "icons": {
       "design": "Design",
       "code": "Code",

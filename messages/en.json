@@ -2,12 +2,12 @@
   "metadata": {
     "siteName": "ZignnnIt",
     "home": {
-      "title": "ZignnnIt — Creative Digital Agency",
+      "title": "ZignnnIt | Creative Digital Agency",
       "description": "We craft brands and products that stand out: brand identity, UI/UX design and web & mobile development for ambitious businesses."
     },
     "projects": {
       "title": "Our Projects",
-      "description": "A showcase of missions we’ve successfully completed — from brand identities to web and mobile apps."
+      "description": "A showcase of missions we’ve successfully completed, from brand identities to web and mobile apps."
     },
     "contact": {
       "title": "Contact Us",
@@ -32,7 +32,7 @@
     "projects": "Projects",
     "contact": "Contact",
     "shop": "Shop",
-    "homeAria": "ZignnnIt — home",
+    "homeAria": "ZignnnIt, home",
     "openMenu": "Open navigation menu",
     "closeMenu": "Close navigation menu",
     "toggleTheme": "Toggle theme"
@@ -47,7 +47,7 @@
     "badge": "Creative Digital Agency",
     "title": "We craft brands and products that stand out.",
     "highlight": "stand out.",
-    "subtitle": "<b>Brand identity, UI/UX and web & mobile development</b> for ambitious businesses — from the first sketch to the final launch.",
+    "subtitle": "<b>Brand identity, UI/UX and web & mobile development</b> for ambitious businesses, from the first sketch to the final launch.",
     "cta": "Ready to zignnn your project?",
     "secondary": "Discover our services",
     "illustrationTitle": "Creative desk: screen with a design app, steaming cup, lamp, clock and cactus",
@@ -68,10 +68,10 @@
   "aboutPage": {
     "badge": "About ZignnnIt",
     "heroTitle": "A creative studio where <hl>design and code</hl> work as one.",
-    "heroText": "We help ambitious businesses stand out and run smoothly — from the brand identity to the product their customers use every day.",
+    "heroText": "We help ambitious businesses stand out and run smoothly, from the brand identity to the product their customers use every day.",
     "storyTitle": "Our <hl>story</hl>",
     "storyP1": "<b>ZignnnIt</b> is built on a simple conviction: a brand and the digital products that carry it should be designed together. Based in Douala, Cameroon, we work with clients wherever they are, bringing graphic design, UI/UX and web & mobile development under one roof.",
-    "storyP2": "Our mission: turn your ideas into digital experiences that are beautiful, useful and built to last. From the first sketch to the launch — and beyond — we stay by your side with a constant focus on quality, clarity and innovation.",
+    "storyP2": "Our mission: turn your ideas into digital experiences that are beautiful, useful and built to last. From the first sketch to the launch and beyond, we stay by your side with a constant focus on quality, clarity and innovation.",
     "processTitle": "How we <hl>work</hl>",
     "processSubtitle": "Four steps, one team, no gaps between design and development.",
     "steps": {
@@ -108,14 +108,14 @@
       },
       "partnership": {
         "title": "Partnership",
-        "text": "We work with you, not just for you — and we stay around after launch."
+        "text": "We work with you, not just for you, and we stay around after launch."
       }
     },
     "teamTitle": "Current <hl>collaborators</hl>",
     "teamSubtitle": "The people behind ZignnnIt.",
     "linkedinAria": "{name} on LinkedIn",
     "ctaTitle": "Have a project in mind?",
-    "ctaText": "Tell us about it — we reply within 24 hours.",
+    "ctaText": "Tell us about it: we reply within 24 hours.",
     "ctaButton": "Let’s talk"
   },
   "services": {
@@ -127,7 +127,7 @@
       "graphicDesign": {
         "title": "Graphic Design",
         "quote": "“Transforming ideas into captivating visuals.”",
-        "description": "We bring your brand to life with unique, impactful designs — from logos to marketing materials — crafted with precision and attention to detail.",
+        "description": "We bring your brand to life with unique, impactful designs, from logos to marketing materials, crafted with precision and attention to detail.",
         "deliverables": [
           "Logo & visual identity",
           "Brand guidelines",
@@ -151,7 +151,7 @@
       "webDevelopment": {
         "title": "Web Development",
         "quote": "“Websites that inspire and perform.”",
-        "description": "Dynamic, responsive websites tailored to your business goals — built for performance, security, and scalability.",
+        "description": "Dynamic, responsive websites tailored to your business goals, built for performance, security, and scalability.",
         "deliverables": [
           "Showcase websites & landing pages",
           "Web apps & dashboards",
@@ -177,7 +177,7 @@
   "projects": {
     "title": "Our <hl>Projects</hl>",
     "subtitle": "Missions we’ve successfully completed.",
-    "pageSubtitle": "A showcase of missions we’ve successfully completed — from branding to full-stack development.",
+    "pageSubtitle": "A showcase of missions we’ve successfully completed, from branding to full-stack development.",
     "viewProject": "View project",
     "seeAll": "See all projects",
     "seeAllSubtitle": "Explore our complete portfolio",
@@ -197,7 +197,7 @@
     "playVideo": "Play the video: {title}",
     "gallery": "Gallery",
     "openImage": "Open image {index} of {total}",
-    "imageAlt": "{title} — visual {index}",
+    "imageAlt": "{title}, visual {index}",
     "close": "Close",
     "previous": "Previous image",
     "next": "Next image",
@@ -217,7 +217,7 @@
   },
   "stats": {
     "title": "Work with <hl>us</hl>",
-    "subtitle": "We transform ideas into unique digital and visual experiences — websites, mobile apps, and graphic design brought to life.",
+    "subtitle": "We transform ideas into unique digital and visual experiences: websites, mobile apps, and graphic design brought to life.",
     "backgroundAlt": "The ZignnnIt team at work",
     "projects": "Projects delivered",
     "clients": "Happy clients",
@@ -300,7 +300,7 @@
     "title": "Design <hl>Templates</hl>",
     "subtitle": "The ideal place where you can buy premium design templates crafted with passion and precision.",
     "comingSoon": "Coming Soon",
-    "description": "We’re crafting a curated collection of professional templates — from web designs to brand identity kits. Stay tuned for something extraordinary.",
+    "description": "We’re crafting a curated collection of professional templates, from web designs to brand identity kits. Stay tuned for something extraordinary.",
     "icons": {
       "design": "Design",
       "code": "Code",

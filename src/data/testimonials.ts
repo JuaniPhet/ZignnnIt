@@ -5,6 +5,8 @@ export type Testimonial = {
   name: string;
   role: Localized;
   quote: Localized;
+  /** Optional portrait (square, ~192 px, in public/img/testimonials). Initials otherwise. */
+  photo?: string;
   /** Optional link to the related case study (project slug). */
   project?: string;
   /**
@@ -29,10 +31,11 @@ export const testimonials: Testimonial[] = [
   },
   {
     name: "Gemmimah Noutat",
-    role: { en: "Content Creator", fr: "Créatrice de contenu" },
+    role: { en: "Voice professional", fr: "Professionnelle des métiers de la voix" },
+    photo: "/img/testimonials/gemmimah-noutat.webp",
     quote: {
-      en: "Pasteefy saves me time on every post. I format my text in seconds and it looks exactly right on LinkedIn — I can’t go back.",
-      fr: "Pasteefy me fait gagner du temps à chaque publication. Je mets mon texte en forme en quelques secondes et le rendu est parfait sur LinkedIn — je ne peux plus m’en passer.",
+      en: "This software is a real gem for content creators! I could apply several fonts directly to my text, without having to cut and paste the part to change like with other tools. It really saves time. BRAVO 👏🏿",
+      fr: "Ce logiciel est une vraie pépite pour les créateurs de contenu ! J’ai pu appliquer plusieurs polices directement à mon texte, sans avoir à couper-coller la partie à modifier comme sur les autres outils. Ça fait vraiment gagner du temps. BRAVO 👏🏿",
     },
     project: "pasteefy",
   },
