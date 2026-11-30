@@ -61,7 +61,7 @@ export default function ProjectCard({ project, sizes, className, as: Heading = "
             className="bg-primary text-primary-foreground px-5 py-2 font-semibold rounded-lg hover:brightness-110 active:scale-[0.97] transition-all text-sm sm:text-base"
           >
             {t("viewProject")}
-            <span className="sr-only"> — {project.title}</span>
+            <span className="sr-only">: {project.title}</span>
           </Link>
           <span className="inline-flex items-center text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full bg-amber/15 text-carbon dark:text-amber border border-amber/30">
             {t(`categories.${project.category}`)}

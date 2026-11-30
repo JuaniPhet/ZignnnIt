@@ -56,7 +56,7 @@ function Card({ item, hidden }: { item: Testimonial; hidden?: boolean }) {
           tabIndex={hidden ? -1 : undefined}
           className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-amber-text hover:underline underline-offset-4"
         >
-          {tp("viewProject")} — {project.title}
+          {tp("viewProject")} {project.title}
           <i className="ri-arrow-right-line" aria-hidden="true"></i>
         </Link>
       )}
