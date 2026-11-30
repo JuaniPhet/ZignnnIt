@@ -31,7 +31,7 @@ export const testimonials: Testimonial[] = [
   },
   {
     name: "Gemmimah Noutat",
-    role: { en: "Voice professional", fr: "Professionnel des métiers de la voix" },
+    role: { en: "Voice professional", fr: "Professionnelle des métiers de la voix" },
     photo: "/img/testimonials/gemmimah-noutat.webp",
     quote: {
       en: "This software is a real gem for content creators! I could apply several fonts directly to my text, without having to cut and paste the part to change like with other tools. It really saves time. BRAVO 👏🏿",
